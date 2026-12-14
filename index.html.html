@@ -1,0 +1,1519 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atul Kumar Mishra — CSE (AI &amp; Data Science) | Portfolio &amp; CV</title>
+  <meta name="description" content="Personal portfolio and interactive print-ready CV of Atul Kumar Mishra — B.Tech CSE (AI & Data Science) undergraduate at Shri Ram College, Jabalpur (RGPV)." />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Syne / Plus Jakarta Sans, Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Font Awesome Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            noir: '#09090B',
+            onyx: '#121216',
+            graphite: '#18181F',
+            gold: '#E5B869',
+            goldLight: '#F3D08E',
+            emeraldAccent: '#10B981',
+            ivory: '#F4F4F5',
+            silver: '#A1A1AA',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* =========================================================
+       LUXURY EDITORIAL CARBON NOIR & CHAMPAGNE GOLD THEME
+    ========================================================== */
+    :root {
+      --bg-noir: #09090B;
+      --bg-onyx: #121216;
+      --accent-gold: #E5B869;
+      --accent-emerald: #10B981;
+      --text-ivory: #F4F4F5;
+      --text-silver: #A1A1AA;
+    }
+
+    body {
+      background-color: #09090B;
+      color: #F4F4F5;
+      font-family: 'Inter', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Strict Horizontal 50/50 Split Hero (Locked Side-by-Side) */
+    .split-hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      height: 100vh;
+      min-height: 600px;
+      width: 100%;
+    }
+
+    /* On ultra-narrow phones (< 540px), keep horizontal split readable or cleanly proportional */
+    @media (max-width: 539px) {
+      .split-hero-grid {
+        grid-template-columns: 44% 56%;
+        height: 100svh;
+        min-height: 540px;
+      }
+    }
+
+    /* Architectural Fine Grid Overlay */
+    .editorial-grid-bg {
+      background-size: 40px 40px;
+      background-image:
+        linear-gradient(to right, rgba(229, 184, 105, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(229, 184, 105, 0.04) 1px, transparent 1px);
+    }
+
+    /* Cursor-Tracking Spotlight Card */
+    .spotlight-card {
+      position: relative;
+      background: #121216;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease, box-shadow 0.28s ease;
+    }
+    .spotlight-card::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      padding: 1px;
+      background: radial-gradient(
+        480px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+        rgba(229, 184, 105, 0.42),
+        rgba(16, 185, 129, 0.14),
+        transparent 70%
+      );
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    .spotlight-card:hover::before {
+      opacity: 1;
+    }
+    .spotlight-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(229, 184, 105, 0.28);
+      box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.75);
+    }
+
+    /* Terminal Cursor Blink */
+    @keyframes blinkCursor {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .cursor-blink {
+      animation: blinkCursor 1.05s infinite;
+    }
+
+    /* Champagne Gold Shimmer Text */
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #F3D08E 0%, #E5B869 50%, #C69343 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    /* Safe Progressive Reveal */
+    .reveal-section {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 0.65s ease, transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .js-ready .reveal-section.is-hidden {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 7px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #09090B;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #27272A;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #E5B869;
+    }
+
+    /* =========================================================
+       CLEAN WHITE A4 PRINT / PDF STYLESHEET
+    ========================================================== */
+    @media print {
+      @page {
+        margin: 11mm;
+        size: A4 portrait;
+      }
+      body {
+        background: #FFFFFF !important;
+        color: #09090B !important;
+      }
+      .no-print {
+        display: none !important;
+      }
+      section {
+        padding: 0 !important;
+        margin: 0 !important;
+        background: #FFFFFF !important;
+        border: none !important;
+      }
+      #printable-cv {
+        display: block !important;
+        background: #FFFFFF !important;
+        color: #09090B !important;
+        border: none !important;
+        box-shadow: none !important;
+        padding: 0 !important;
+        margin: 0 !important;
+        width: 100% !important;
+      }
+      #printable-cv * {
+        color: #09090B !important;
+        background: transparent !important;
+        border-color: #CBD5E1 !important;
+        box-shadow: none !important;
+      }
+      #printable-cv .print-accent {
+        color: #9A6B1E !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-noir text-ivory antialiased selection:bg-gold selection:text-noir">
+
+  <!-- Top Scroll Progress Bar -->
+  <div class="fixed top-0 left-0 right-0 h-[2px] z-50 bg-transparent no-print">
+    <div id="scroll-progress" class="h-full w-0 bg-gradient-to-r from-gold via-goldLight to-emeraldAccent transition-all duration-75"></div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div
+    id="toast"
+    role="status"
+    aria-live="polite"
+    class="fixed bottom-6 right-5 z-50 translate-y-8 opacity-0 pointer-events-none transition-all duration-300 flex items-center gap-3 px-4 py-3 rounded-xl bg-onyx text-ivory border border-gold/40 shadow-2xl no-print"
+  >
+    <span class="w-2 h-2 rounded-full bg-emeraldAccent"></span>
+    <span id="toast-message" class="text-xs sm:text-sm font-medium">Copied!</span>
+  </div>
+
+  <!-- =========================================================
+       STICKY GLASS NAVBAR (APPEARS AFTER SCROLLING PAST 50/50 HERO)
+  ========================================================== -->
+  <header
+    id="sticky-navbar"
+    class="fixed top-0 left-0 right-0 z-40 -translate-y-full opacity-0 pointer-events-none transition-all duration-300 bg-noir/85 backdrop-blur-xl border-b border-white/10 no-print"
+  >
+    <nav class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <a href="#hero" class="flex items-center gap-2.5 group shrink-0">
+        <div class="w-8 h-8 rounded-lg bg-onyx border border-gold/40 flex items-center justify-center text-gold font-display font-extrabold text-xs tracking-wider overflow-hidden">
+          <img
+            src="./profile.jpg"
+            alt="Atul Kumar Mishra"
+            class="profile-sync-img w-full h-full object-cover hidden"
+            onload="handlePhotoLoaded(this)"
+            onerror="handlePhotoError(this)"
+          />
+          <span class="profile-fallback-badge">AKM</span>
+        </div>
+        <span class="font-display font-bold text-sm sm:text-base text-ivory group-hover:text-gold transition">
+          Atul Kumar Mishra
+        </span>
+      </a>
+
+      <div class="hidden md:flex items-center gap-1 bg-onyx/90 p-1 rounded-xl border border-white/10">
+        <a href="#about" class="px-3.5 py-1.5 rounded-lg text-xs font-semibold text-silver hover:text-ivory hover:bg-white/5 transition">About</a>
+        <a href="#skills" class="px-3.5 py-1.5 rounded-lg text-xs font-semibold text-silver hover:text-ivory hover:bg-white/5 transition">Skills</a>
+        <a href="#projects" class="px-3.5 py-1.5 rounded-lg text-xs font-semibold text-silver hover:text-ivory hover:bg-white/5 transition">Projects</a>
+        <a href="#resume" class="px-3.5 py-1.5 rounded-lg text-xs font-semibold text-silver hover:text-ivory hover:bg-white/5 transition">Resume / CV</a>
+        <a href="#deploy" class="px-3.5 py-1.5 rounded-lg text-xs font-semibold text-silver hover:text-ivory hover:bg-white/5 transition">Deploy</a>
+      </div>
+
+      <div class="flex items-center gap-2.5">
+        <button
+          type="button"
+          onclick="openCommandPalette()"
+          class="hidden sm:inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-onyx border border-white/10 hover:border-gold/40 text-xs font-mono text-silver hover:text-ivory transition"
+          title="Quick Command Menu"
+        >
+          <i class="fa-solid fa-magnifying-glass text-[10px] text-gold"></i>
+          <span>Menu</span>
+          <kbd class="px-1.5 py-0.5 rounded bg-noir text-[10px] text-silver border border-white/10">Ctrl K</kbd>
+        </button>
+
+        <button
+          type="button"
+          onclick="triggerPrintCV()"
+          class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-gold hover:bg-goldLight text-noir font-display font-bold text-xs tracking-wide transition shadow-lg shadow-gold/15 active:scale-95"
+        >
+          <i class="fa-solid fa-file-arrow-down"></i>
+          <span>Print / PDF CV</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- =========================================================
+       1. STRICT HORIZONTAL 50/50 SPLIT-SCREEN HERO (100VH)
+       LEFT HALF = STUDIO PORTRAIT | RIGHT HALF = HELLO WORLD + 5 POINTS
+  ========================================================== -->
+  <section id="hero" class="split-hero-grid overflow-hidden border-b border-white/10 no-print">
+
+    <!-- =======================================================
+         LEFT 50%: FULL-BLEED STUDIO PORTRAIT SHOWCASE
+    ======================================================== -->
+    <div class="relative h-full bg-[#060608] editorial-grid-bg border-r border-white/10 flex flex-col justify-between p-4 sm:p-8 lg:p-11 overflow-hidden">
+      <!-- Subtle Luxury Ambient Rim Light -->
+      <div class="absolute -top-28 -left-28 w-80 h-80 rounded-full bg-gold/15 blur-[120px] pointer-events-none"></div>
+      <div class="absolute -bottom-28 -right-28 w-80 h-80 rounded-full bg-emeraldAccent/10 blur-[120px] pointer-events-none"></div>
+
+      <!-- Top Status Row -->
+      <div class="relative z-10 flex items-center justify-between gap-2">
+        <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-onyx/90 border border-white/10 backdrop-blur-md">
+          <span class="relative flex h-2 w-2">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emeraldAccent opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2 w-2 bg-emeraldAccent"></span>
+          </span>
+          <span class="font-mono text-[10px] sm:text-xs font-medium text-ivory tracking-tight">
+            Jabalpur, IN • B.Tech AI &amp; DS
+          </span>
+        </div>
+
+        <span class="hidden md:inline font-mono text-[11px] tracking-widest uppercase text-silver/70">
+          2025 — 2029
+        </span>
+      </div>
+
+      <!-- Full-Height Studio Portrait Frame -->
+      <div class="relative z-10 flex-1 flex items-center justify-center my-3 sm:my-5 min-h-0">
+        <div class="relative w-full h-full max-w-[440px] max-h-[74vh] rounded-2xl sm:rounded-3xl p-[1.5px] bg-gradient-to-b from-gold/55 via-white/15 to-emeraldAccent/30 shadow-[0_30px_80px_-20px_rgba(0,0,0,0.95)]">
+          <div class="relative w-full h-full rounded-[15px] sm:rounded-[23px] overflow-hidden bg-onyx group">
+
+            <!-- Real Profile Photo (./profile.jpg) -->
+            <img
+              id="hero-profile-photo"
+              src="./profile.jpg"
+              alt="Atul Kumar Mishra"
+              class="profile-sync-img w-full h-full object-cover object-center hidden transition-transform duration-700 group-hover:scale-[1.03]"
+              onload="handlePhotoLoaded(this)"
+              onerror="handlePhotoError(this)"
+            />
+
+            <!-- Luxury Geometric 'AKM' Emblem Fallback -->
+            <div id="hero-photo-fallback" class="w-full h-full flex flex-col items-center justify-center p-4 sm:p-8 text-center bg-gradient-to-br from-[#14141A] via-noir to-[#0D0D11]">
+              <div class="relative w-20 h-20 sm:w-32 sm:h-32 rounded-2xl sm:rounded-3xl bg-gradient-to-br from-gold via-goldLight to-emeraldAccent p-[1.5px] shadow-2xl mb-4 sm:mb-6">
+                <div class="w-full h-full rounded-[15px] sm:rounded-[22px] bg-noir flex items-center justify-center">
+                  <span class="font-display font-extrabold text-2xl sm:text-5xl tracking-tight gold-gradient-text">AKM</span>
+                </div>
+              </div>
+              <p class="font-display font-bold text-sm sm:text-xl text-ivory">Atul Kumar Mishra</p>
+              <p class="font-mono text-[10px] sm:text-xs text-silver mt-2 max-w-[250px] leading-relaxed">
+                Add <span class="text-gold font-semibold">profile.jpg</span> in your GitHub repo root, or preview your photo right now below.
+              </p>
+            </div>
+
+            <!-- Subtle Bottom Vignette -->
+            <div class="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-noir/90 via-noir/35 to-transparent pointer-events-none"></div>
+
+            <!-- Instant Live Photo Upload / Preview Trigger -->
+            <label
+              for="live-photo-input"
+              class="absolute bottom-3 right-3 sm:bottom-4 sm:right-4 z-20 cursor-pointer inline-flex items-center gap-2 px-3 py-1.5 sm:px-3.5 sm:py-2 rounded-xl bg-noir/85 hover:bg-gold text-ivory hover:text-noir border border-gold/40 backdrop-blur-md text-[10px] sm:text-xs font-mono font-semibold shadow-xl transition active:scale-95"
+              title="Preview any portrait photo from your device immediately"
+            >
+              <i class="fa-solid fa-camera text-gold group-hover:text-inherit"></i>
+              <span>Upload / Test Photo</span>
+            </label>
+            <input id="live-photo-input" type="file" accept="image/*" class="hidden" onchange="previewLocalPhoto(event)" />
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Editorial Caption -->
+      <div class="relative z-10 flex items-center justify-between text-[10px] sm:text-[11px] font-mono text-silver/70">
+        <span>SHRI RAM COLLEGE • RGPV</span>
+        <span class="hidden sm:inline text-gold/80">PORTRAIT // 01</span>
+      </div>
+    </div>
+
+    <!-- =======================================================
+         RIGHT 50%: CARBON NOIR EDITORIAL TYPOGRAPHY PANEL
+    ======================================================== -->
+    <div class="relative h-full bg-noir text-ivory flex flex-col justify-between p-4 sm:p-8 lg:p-12 xl:px-16 overflow-y-auto">
+      
+      <!-- Top Minimal Header & Quick Nav -->
+      <header class="flex items-center justify-between gap-2">
+        <span class="font-mono text-[10px] sm:text-xs font-semibold tracking-widest uppercase text-gold">
+          AKM // PORTFOLIO
+        </span>
+
+        <nav aria-label="Primary Split Navigation" class="hidden sm:flex items-center gap-4 lg:gap-5 text-xs font-semibold text-silver">
+          <a href="#about" class="hover:text-gold transition">About</a>
+          <a href="#skills" class="hover:text-gold transition">Skills</a>
+          <a href="#projects" class="hover:text-gold transition">Projects</a>
+          <a href="#resume" class="hover:text-gold transition">CV</a>
+          <button
+            type="button"
+            onclick="openCommandPalette()"
+            class="px-2.5 py-1 rounded-lg bg-onyx border border-white/10 hover:border-gold/40 text-[11px] font-mono text-silver hover:text-ivory transition"
+          >
+            ⌘K
+          </button>
+        </nav>
+      </header>
+
+      <!-- Focal Content: > Hello World_, I’m Atul., and 5 Crisp Main Points -->
+      <div class="my-auto py-4 max-w-xl space-y-4 sm:space-y-6">
+        
+        <!-- Terminal Eyebrow & Display Name -->
+        <div class="space-y-1.5 sm:space-y-2">
+          <p class="font-mono text-xs sm:text-sm md:text-base font-semibold text-emeraldAccent tracking-tight">
+            &gt; Hello World<span class="cursor-blink">_</span>
+          </p>
+          <h1 class="font-display font-extrabold text-3xl sm:text-5xl xl:text-[60px] leading-[1.04] tracking-tight text-ivory">
+            I’m <span class="gold-gradient-text">Atul.</span>
+          </h1>
+          <p class="font-display font-semibold text-xs sm:text-base text-silver tracking-wide">
+            Atul Kumar Mishra
+          </p>
+        </div>
+
+        <!-- 5 High-Impact Main Points -->
+        <ul class="space-y-2.5 sm:space-y-3 text-xs sm:text-sm xl:text-[15px] text-silver leading-snug">
+          <li class="flex items-start gap-2.5 sm:gap-3">
+            <span class="w-5 h-5 sm:w-6 sm:h-6 rounded-lg bg-gold/10 border border-gold/25 text-gold flex items-center justify-center shrink-0 mt-0.5 text-[10px] sm:text-xs">
+              <i class="fa-solid fa-graduation-cap"></i>
+            </span>
+            <span>
+              <strong class="font-semibold text-ivory">B.Tech CSE (AI &amp; Data Science)</strong> — 2nd Year / 3rd Sem at Shri Ram College, Jabalpur (RGPV).
+            </span>
+          </li>
+
+          <li class="flex items-start gap-2.5 sm:gap-3">
+            <span class="w-5 h-5 sm:w-6 sm:h-6 rounded-lg bg-emeraldAccent/10 border border-emeraldAccent/25 text-emeraldAccent flex items-center justify-center shrink-0 mt-0.5 text-[10px] sm:text-xs">
+              <i class="fa-solid fa-code"></i>
+            </span>
+            <span>
+              <strong class="font-semibold text-ivory">Core Stack:</strong> Proficient in <strong class="font-semibold text-ivory">C++</strong> &amp; Data Structures; actively building with <strong class="font-semibold text-ivory">Python</strong>.
+            </span>
+          </li>
+
+          <li class="flex items-start gap-2.5 sm:gap-3">
+            <span class="w-5 h-5 sm:w-6 sm:h-6 rounded-lg bg-gold/10 border border-gold/25 text-gold flex items-center justify-center shrink-0 mt-0.5 text-[10px] sm:text-xs">
+              <i class="fa-solid fa-bullseye"></i>
+            </span>
+            <span>
+              <strong class="font-semibold text-ivory">Career Focus:</strong> Aspiring <strong class="font-semibold text-ivory">Software Engineer &amp; Data Scientist</strong> alongside <strong class="font-semibold text-ivory">Govt. Exam</strong> prep.
+            </span>
+          </li>
+
+          <li class="flex items-start gap-2.5 sm:gap-3">
+            <span class="w-5 h-5 sm:w-6 sm:h-6 rounded-lg bg-emeraldAccent/10 border border-emeraldAccent/25 text-emeraldAccent flex items-center justify-center shrink-0 mt-0.5 text-[10px] sm:text-xs">
+              <i class="fa-solid fa-location-dot"></i>
+            </span>
+            <span>
+              <strong class="font-semibold text-ivory">Roots:</strong> From <strong class="font-semibold text-ivory">Deo, Aurangabad (Bihar)</strong> — grounded, disciplined, and detail-driven.
+            </span>
+          </li>
+
+          <li class="flex items-start gap-2.5 sm:gap-3">
+            <span class="w-5 h-5 sm:w-6 sm:h-6 rounded-lg bg-gold/10 border border-gold/25 text-gold flex items-center justify-center shrink-0 mt-0.5 text-[10px] sm:text-xs">
+              <i class="fa-solid fa-flag-checkered"></i>
+            </span>
+            <span>
+              <strong class="font-semibold text-ivory">Beyond Code:</strong> Passionate about <strong class="font-semibold text-ivory">Cricket</strong>, <strong class="font-semibold text-ivory">Motorsports</strong> (bikes &amp; cars), and clean architecture.
+            </span>
+          </li>
+        </ul>
+
+        <!-- Primary Action Buttons -->
+        <div class="flex flex-wrap items-center gap-2.5 sm:gap-3.5 pt-1">
+          <a
+            href="#resume"
+            class="inline-flex items-center gap-2 px-4 py-2.5 sm:px-6 sm:py-3.5 rounded-xl bg-gold hover:bg-goldLight text-noir font-display font-bold text-xs sm:text-sm transition shadow-lg shadow-gold/15 active:scale-95"
+          >
+            <i class="fa-solid fa-file-lines"></i>
+            <span>View Resume / CV</span>
+          </a>
+
+          <a
+            href="#projects"
+            class="inline-flex items-center gap-2 px-4 py-2.5 sm:px-6 sm:py-3.5 rounded-xl bg-onyx hover:bg-graphite border border-white/15 hover:border-gold/40 text-ivory font-display font-bold text-xs sm:text-sm transition active:scale-95"
+          >
+            <span>Explore Projects</span>
+            <i class="fa-solid fa-arrow-right text-xs text-gold"></i>
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Bottom Scroll Cue & Social Strip -->
+      <div class="flex items-center justify-between pt-2.5 border-t border-white/10">
+        <a href="#about" class="inline-flex items-center gap-2 font-mono text-[10px] sm:text-xs font-medium text-silver hover:text-gold transition group">
+          <span>Scroll for Journey &amp; CV</span>
+          <i class="fa-solid fa-arrow-down text-[10px] text-gold group-hover:translate-y-0.5 transition-transform"></i>
+        </a>
+
+        <div class="flex items-center gap-3 text-silver text-xs sm:text-sm">
+          <a href="https://github.com/" target="_blank" rel="noopener noreferrer" aria-label="GitHub" class="hover:text-ivory transition">
+            <i class="fa-brands fa-github"></i>
+          </a>
+          <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="hover:text-gold transition">
+            <i class="fa-brands fa-linkedin"></i>
+          </a>
+          <button type="button" onclick="copyText('atulkumarmishra.dev@gmail.com', 'Email copied to clipboard!')" aria-label="Copy Email" class="hover:text-emeraldAccent transition">
+            <i class="fa-solid fa-envelope"></i>
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 1: ABOUT & JOURNEY BENTO GRID
+  ========================================================== -->
+  <section id="about" class="bg-noir border-b border-white/10 py-16 sm:py-24 px-4 sm:px-6 no-print">
+    <div class="max-w-6xl mx-auto space-y-10 reveal-section">
+
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-white/10 pb-6">
+        <div>
+          <span class="font-mono text-xs font-bold uppercase tracking-widest text-gold">01 // Background &amp; Mindset</span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-ivory mt-1">
+            About &amp; Journey
+          </h2>
+        </div>
+        <p class="text-sm text-silver max-w-md">
+          From schooling in Bihar to engineering in Jabalpur—combining daily coding consistency with competitive exam discipline.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+
+        <!-- Academic Timeline Card (7 Cols) -->
+        <div class="lg:col-span-7 spotlight-card rounded-2xl p-6 sm:p-8 flex flex-col justify-between">
+          <div class="space-y-5">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold/10 border border-gold/25 text-gold font-mono text-xs font-semibold">
+              <i class="fa-solid fa-route"></i>
+              <span>ACADEMIC TIMELINE</span>
+            </div>
+
+            <h3 class="font-display font-bold text-2xl text-ivory">
+              Deo, Aurangabad to Jabalpur
+            </h3>
+
+            <div class="space-y-6 border-l-2 border-white/15 pl-5 ml-1.5 pt-1">
+              <div class="relative">
+                <span class="absolute -left-[27px] top-1.5 w-3 h-3 rounded-full bg-gold ring-4 ring-onyx"></span>
+                <span class="font-mono text-xs font-bold text-gold">2025 – 2029 (CURRENT • 2ND YEAR / 3RD SEM)</span>
+                <h4 class="font-display font-bold text-base sm:text-lg text-ivory mt-0.5">
+                  B.Tech in CSE (Artificial Intelligence &amp; Data Science)
+                </h4>
+                <p class="text-sm text-silver mt-1 leading-relaxed">
+                  Pursuing engineering at <strong class="text-ivory font-semibold">Shri Ram College, Jabalpur (affiliated to RGPV)</strong>. Building core strength in Data Structures (AD-303), Probability &amp; Statistics (AD-302), C++, and Python.
+                </p>
+              </div>
+
+              <div class="relative">
+                <span class="absolute -left-[27px] top-1.5 w-3 h-3 rounded-full bg-emeraldAccent ring-4 ring-onyx"></span>
+                <span class="font-mono text-xs font-bold text-emeraldAccent">SENIOR SECONDARY (CLASS XII • SCIENCE)</span>
+                <h4 class="font-display font-bold text-base sm:text-lg text-ivory mt-0.5">
+                  B.S.S.N. Inter College, Deo, Aurangabad (Bihar)
+                </h4>
+                <p class="text-sm text-silver mt-1 leading-relaxed">
+                  Completed Class XII in Science (PCM), developing strong mathematical fundamentals and structured problem-solving habits.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-7 pt-5 border-t border-white/10 flex flex-wrap gap-2">
+            <span class="px-3 py-1 rounded-full bg-noir border border-white/10 text-silver font-mono text-xs">Deo, Aurangabad (Bihar)</span>
+            <span class="px-3 py-1 rounded-full bg-noir border border-white/10 text-silver font-mono text-xs">Jabalpur, MP</span>
+            <span class="px-3 py-1 rounded-full bg-emeraldAccent/10 border border-emeraldAccent/25 text-emeraldAccent font-mono text-xs font-semibold">RGPV Batch ’29</span>
+          </div>
+        </div>
+
+        <!-- Dual-Track & Interests Bento (5 Cols) -->
+        <div class="lg:col-span-5 flex flex-col gap-5">
+
+          <div class="spotlight-card rounded-2xl p-6">
+            <div class="flex items-center justify-between mb-2">
+              <span class="px-2.5 py-1 rounded-md bg-gold/10 text-gold font-mono text-[11px] font-bold">TRACK 01</span>
+              <i class="fa-solid fa-laptop-code text-gold"></i>
+            </div>
+            <h3 class="font-display font-bold text-lg text-ivory">Software &amp; AI/DS Engineering</h3>
+            <p class="text-sm text-silver mt-1.5 leading-relaxed">
+              Writing clean C++ logic, mastering data structures step by step, and building Python scripts to understand practical data workflows.
+            </p>
+          </div>
+
+          <div class="spotlight-card rounded-2xl p-6">
+            <div class="flex items-center justify-between mb-2">
+              <span class="px-2.5 py-1 rounded-md bg-emeraldAccent/10 text-emeraldAccent font-mono text-[11px] font-bold">TRACK 02</span>
+              <i class="fa-solid fa-book-open-reader text-emeraldAccent"></i>
+            </div>
+            <h3 class="font-display font-bold text-lg text-ivory">Government Exam Preparation</h3>
+            <p class="text-sm text-silver mt-1.5 leading-relaxed">
+              Balancing semester coursework with daily quantitative aptitude, logical reasoning, and general awareness discipline.
+            </p>
+          </div>
+
+          <div class="spotlight-card rounded-2xl p-6 bg-gradient-to-br from-onyx to-[#191612]">
+            <div class="flex items-center justify-between mb-2">
+              <span class="px-2.5 py-1 rounded-md bg-gold/15 text-goldLight font-mono text-[11px] font-bold">OFF-SCREEN</span>
+              <i class="fa-solid fa-motorcycle text-gold"></i>
+            </div>
+            <h3 class="font-display font-bold text-lg text-ivory">Cricket &amp; Motorsports</h3>
+            <p class="text-sm text-silver mt-1.5 leading-relaxed">
+              Enthusiast of cricket strategy and high-performance bikes &amp; cars—appreciating precision engineering, focus, and speed with control.
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 2: FILTERABLE TECHNICAL SKILLS MATRIX
+  ========================================================== -->
+  <section id="skills" class="bg-[#0C0C0F] border-b border-white/10 py-16 sm:py-24 px-4 sm:px-6 no-print">
+    <div class="max-w-6xl mx-auto space-y-10 reveal-section">
+
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-white/10 pb-6">
+        <div>
+          <span class="font-mono text-xs font-bold uppercase tracking-widest text-gold">02 // Technical Arsenal</span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-ivory mt-1">
+            Skills &amp; Core Foundations
+          </h2>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="flex flex-wrap gap-2" role="tablist" aria-label="Skill category filters">
+          <button type="button" data-skill-filter="all" class="skill-tab px-4 py-2 rounded-xl text-xs font-mono font-bold bg-gold text-noir shadow-sm transition">
+            All
+          </button>
+          <button type="button" data-skill-filter="languages" class="skill-tab px-4 py-2 rounded-xl text-xs font-mono font-semibold bg-onyx text-silver border border-white/10 hover:border-gold/40 hover:text-ivory transition">
+            Languages
+          </button>
+          <button type="button" data-skill-filter="core" class="skill-tab px-4 py-2 rounded-xl text-xs font-mono font-semibold bg-onyx text-silver border border-white/10 hover:border-gold/40 hover:text-ivory transition">
+            Core CS &amp; Math
+          </button>
+          <button type="button" data-skill-filter="tools" class="skill-tab px-4 py-2 rounded-xl text-xs font-mono font-semibold bg-onyx text-silver border border-white/10 hover:border-gold/40 hover:text-ivory transition">
+            Tools &amp; Web
+          </button>
+        </div>
+      </div>
+
+      <div id="skills-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+        <!-- Populated via JS -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 3: AUTHENTIC 2ND-YEAR ENGINEERING PROJECTS
+  ========================================================== -->
+  <section id="projects" class="bg-noir border-b border-white/10 py-16 sm:py-24 px-4 sm:px-6 no-print">
+    <div class="max-w-6xl mx-auto space-y-10 reveal-section">
+
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-white/10 pb-6">
+        <div>
+          <span class="font-mono text-xs font-bold uppercase tracking-widest text-gold">03 // Practical Builds</span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-ivory mt-1">
+            Projects
+          </h2>
+        </div>
+        <p class="text-sm text-silver max-w-md">
+          Grounded 2nd-year engineering builds. Click any card to inspect the <strong class="text-ivory">Problem, Approach &amp; Takeaways</strong>.
+        </p>
+      </div>
+
+      <div id="projects-grid" class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <!-- Populated via JS -->
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 4: INTERACTIVE, QUICK-EDITABLE & PRINT-READY A4 CV
+  ========================================================== -->
+  <section id="resume" class="bg-[#0C0C0F] border-b border-white/10 py-16 sm:py-24 px-4 sm:px-6">
+    <div class="max-w-5xl mx-auto space-y-8 reveal-section">
+
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-white/10 pb-6 no-print">
+        <div>
+          <span class="font-mono text-xs font-bold uppercase tracking-widest text-gold">04 // Curriculum Vitae</span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-ivory mt-1">
+            Interactive Resume / CV
+          </h2>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2.5">
+          <button
+            type="button"
+            onclick="toggleQuickEditCV()"
+            id="toggle-edit-btn"
+            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-onyx hover:bg-graphite border border-gold/35 text-xs font-mono font-semibold text-gold transition active:scale-95"
+          >
+            <i class="fa-solid fa-pen-to-square"></i>
+            <span>Quick Edit Details</span>
+          </button>
+
+          <button
+            type="button"
+            onclick="copyResumeSummary()"
+            class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-onyx hover:bg-graphite border border-white/10 text-xs font-mono font-semibold text-ivory transition active:scale-95"
+          >
+            <i class="fa-regular fa-copy text-emeraldAccent"></i>
+            <span>Copy CV Text</span>
+          </button>
+
+          <button
+            type="button"
+            onclick="triggerPrintCV()"
+            class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gold hover:bg-goldLight text-noir font-display font-bold text-xs sm:text-sm transition shadow-lg shadow-gold/15 active:scale-95"
+          >
+            <i class="fa-solid fa-file-pdf"></i>
+            <span>Download / Print A4 PDF</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Inline Quick-Edit Drawer (Hidden by default, excluded from Print) -->
+      <div id="cv-edit-drawer" class="hidden rounded-2xl bg-onyx border border-gold/35 p-5 sm:p-6 space-y-4 no-print">
+        <div class="flex items-center justify-between">
+          <p class="font-mono text-xs font-bold uppercase tracking-wider text-gold">
+            <i class="fa-solid fa-sliders mr-1.5"></i> Customize Your CV Contact &amp; Academic Details Before Printing
+          </p>
+          <button type="button" onclick="toggleQuickEditCV()" class="text-xs font-mono text-silver hover:text-ivory">Done</button>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 text-xs">
+          <div>
+            <label class="block font-mono text-[11px] text-silver mb-1">Email</label>
+            <input id="edit-email" type="text" value="atulkumarmishra.dev@gmail.com" oninput="syncCVFields()" class="w-full px-3 py-2 rounded-lg bg-noir border border-white/15 text-ivory font-mono focus:border-gold focus:outline-none" />
+          </div>
+          <div>
+            <label class="block font-mono text-[11px] text-silver mb-1">Phone</label>
+            <input id="edit-phone" type="text" value="+91 98765 43210" oninput="syncCVFields()" class="w-full px-3 py-2 rounded-lg bg-noir border border-white/15 text-ivory font-mono focus:border-gold focus:outline-none" />
+          </div>
+          <div>
+            <label class="block font-mono text-[11px] text-silver mb-1">GitHub Handle</label>
+            <input id="edit-github" type="text" value="github.com/atulkumarmishra" oninput="syncCVFields()" class="w-full px-3 py-2 rounded-lg bg-noir border border-white/15 text-ivory font-mono focus:border-gold focus:outline-none" />
+          </div>
+          <div>
+            <label class="block font-mono text-[11px] text-silver mb-1">LinkedIn Handle</label>
+            <input id="edit-linkedin" type="text" value="linkedin.com/in/atulkumarmishra" oninput="syncCVFields()" class="w-full px-3 py-2 rounded-lg bg-noir border border-white/15 text-ivory font-mono focus:border-gold focus:outline-none" />
+          </div>
+          <div>
+            <label class="block font-mono text-[11px] text-silver mb-1">Current CGPA / Status</label>
+            <input id="edit-cgpa" type="text" value="3rd Sem • Active" oninput="syncCVFields()" class="w-full px-3 py-2 rounded-lg bg-noir border border-white/15 text-ivory font-mono focus:border-gold focus:outline-none" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Executive A4-Proportioned Resume Card -->
+      <div id="printable-cv" class="rounded-2xl bg-onyx border border-white/10 p-6 sm:p-10 lg:p-12 shadow-2xl">
+
+        <!-- CV Top Header -->
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b-2 border-gold/50">
+          <div>
+            <h3 class="font-display font-extrabold text-2xl sm:text-3xl tracking-tight text-ivory">
+              ATUL KUMAR MISHRA
+            </h3>
+            <p class="font-semibold text-sm sm:text-base text-gold print-accent mt-1">
+              B.Tech Undergraduate — Computer Science &amp; Engineering (AI &amp; Data Science)
+            </p>
+          </div>
+
+          <div class="font-mono text-xs text-silver space-y-1 md:text-right">
+            <p><i class="fa-solid fa-location-dot text-gold mr-1.5"></i> Jabalpur, MP (Hometown: Deo, Aurangabad, Bihar)</p>
+            <p><i class="fa-solid fa-envelope text-emeraldAccent mr-1.5"></i> <span id="cv-email">atulkumarmishra.dev@gmail.com</span> • <span id="cv-phone">+91 98765 43210</span></p>
+            <p><i class="fa-brands fa-github text-ivory mr-1.5"></i> <span id="cv-github">github.com/atulkumarmishra</span> | <span id="cv-linkedin">linkedin.com/in/atulkumarmishra</span></p>
+          </div>
+        </div>
+
+        <!-- CV Two-Column Body -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 pt-7">
+
+          <!-- Left Column (7 Cols): Objective, Education, Projects -->
+          <div class="lg:col-span-7 space-y-7">
+
+            <div>
+              <h4 class="font-mono text-xs font-bold uppercase tracking-widest text-gold print-accent mb-2">
+                Career Objective
+              </h4>
+              <p class="text-sm text-silver leading-relaxed">
+                Disciplined 2nd-year B.Tech Computer Science (AI &amp; Data Science) undergraduate with a strong foundation in C++ and Data Structures, actively building practical proficiency in Python and modern web development. Seeking software engineering and data learning opportunities alongside focused preparation for government competitive exams.
+              </p>
+            </div>
+
+            <div>
+              <h4 class="font-mono text-xs font-bold uppercase tracking-widest text-gold print-accent mb-3.5">
+                Education
+              </h4>
+              <div class="space-y-4 border-l-2 border-white/15 pl-4 ml-1">
+                <div class="relative">
+                  <span class="absolute -left-[21px] top-1.5 w-2.5 h-2.5 rounded-full bg-gold"></span>
+                  <div class="flex flex-wrap items-center justify-between gap-1">
+                    <h5 class="font-display font-bold text-base text-ivory">
+                      B.Tech in CSE (Artificial Intelligence &amp; Data Science)
+                    </h5>
+                    <span class="font-mono text-xs font-semibold text-gold print-accent">2025 – 2029 (<span id="cv-cgpa">3rd Sem • Active</span>)</span>
+                  </div>
+                  <p class="text-sm font-medium text-silver">
+                    Shri Ram College, Jabalpur (Affiliated to RGPV, Bhopal)
+                  </p>
+                </div>
+
+                <div class="relative">
+                  <span class="absolute -left-[21px] top-1.5 w-2.5 h-2.5 rounded-full bg-emeraldAccent"></span>
+                  <div class="flex flex-wrap items-center justify-between gap-1">
+                    <h5 class="font-display font-bold text-base text-ivory">
+                      Class XII (Senior Secondary — Science / PCM)
+                    </h5>
+                    <span class="font-mono text-xs font-semibold text-emeraldAccent print-accent">Completed</span>
+                  </div>
+                  <p class="text-sm font-medium text-silver">
+                    B.S.S.N. Inter College, Deo, Aurangabad, Bihar
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h4 class="font-mono text-xs font-bold uppercase tracking-widest text-gold print-accent mb-3">
+                Projects
+              </h4>
+              <ul class="space-y-2.5 text-sm text-silver">
+                <li class="flex items-start gap-2">
+                  <span class="text-gold font-bold">•</span>
+                  <span><strong class="text-ivory">C++ DSA &amp; Algorithmic Vault:</strong> Structured implementations of arrays, linked lists, stacks, queues, trees, and sorting algorithms for RGPV AD-303 coursework.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="text-gold font-bold">•</span>
+                  <span><strong class="text-ivory">Academic SGPA &amp; Attendance CLI (Python):</strong> Command-line utility built while learning Python to compute RGPV semester SGPA and monitor 75% subject attendance eligibility.</span>
+                </li>
+                <li class="flex items-start gap-2">
+                  <span class="text-gold font-bold">•</span>
+                  <span><strong class="text-ivory">Personal Portfolio &amp; Print-Ready CV:</strong> Responsive 50/50 split-screen web application deployed on Vercel via GitHub with 1-click A4 PDF output.</span>
+                </li>
+              </ul>
+            </div>
+
+          </div>
+
+          <!-- Right Column (5 Cols): Technical Skills, Coursework, Interests -->
+          <div class="lg:col-span-5 space-y-6 lg:border-l lg:border-white/10 lg:pl-8">
+
+            <div>
+              <h4 class="font-mono text-xs font-bold uppercase tracking-widest text-gold print-accent mb-3">
+                Technical Skills
+              </h4>
+              <div class="space-y-2.5 text-xs sm:text-sm">
+                <div class="p-3 rounded-xl bg-noir border border-white/10">
+                  <span class="block font-mono text-[11px] text-silver">LANGUAGES</span>
+                  <span class="font-semibold text-ivory">C++ (Proficient), Python (Learning), C &amp; Java (Basics)</span>
+                </div>
+                <div class="p-3 rounded-xl bg-noir border border-white/10">
+                  <span class="block font-mono text-[11px] text-silver">CORE CS &amp; MATH</span>
+                  <span class="font-semibold text-ivory">Data Structures, Algorithms, OOP, Probability &amp; Statistics</span>
+                </div>
+                <div class="p-3 rounded-xl bg-noir border border-white/10">
+                  <span class="block font-mono text-[11px] text-silver">TOOLS &amp; WEB</span>
+                  <span class="font-semibold text-ivory">HTML5, Tailwind CSS, JavaScript, Git, GitHub, Vercel</span>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <h4 class="font-mono text-xs font-bold uppercase tracking-widest text-gold print-accent mb-2.5">
+                Relevant Coursework
+              </h4>
+              <div class="flex flex-wrap gap-1.5">
+                <span class="px-2.5 py-1 rounded-lg bg-noir border border-white/10 text-ivory font-mono text-xs">Data Structures (AD-303)</span>
+                <span class="px-2.5 py-1 rounded-lg bg-noir border border-white/10 text-ivory font-mono text-xs">Probability &amp; Statistics (AD-302)</span>
+                <span class="px-2.5 py-1 rounded-lg bg-noir border border-white/10 text-ivory font-mono text-xs">Artificial Intelligence</span>
+                <span class="px-2.5 py-1 rounded-lg bg-noir border border-white/10 text-ivory font-mono text-xs">Discrete Mathematics</span>
+              </div>
+            </div>
+
+            <div>
+              <h4 class="font-mono text-xs font-bold uppercase tracking-widest text-gold print-accent mb-2">
+                Interests &amp; Languages
+              </h4>
+              <ul class="space-y-1.5 text-xs sm:text-sm text-silver">
+                <li><strong class="text-ivory">Interests:</strong> Cricket, Motorsports (Bikes &amp; Cars), Competitive Aptitude.</li>
+                <li><strong class="text-ivory">Languages:</strong> Hindi (Native), English (Working Proficiency).</li>
+              </ul>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       SECTION 5: 3-STEP GITHUB + VERCEL LAUNCH CHECKLIST
+  ========================================================== -->
+  <section id="deploy" class="bg-noir py-16 sm:py-24 px-4 sm:px-6 no-print">
+    <div class="max-w-6xl mx-auto space-y-10 reveal-section">
+
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-white/10 pb-6">
+        <div>
+          <span class="font-mono text-xs font-bold uppercase tracking-widest text-emeraldAccent">05 // Go Live in 2 Minutes</span>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-ivory mt-1">
+            GitHub + Vercel Launch Checklist
+          </h2>
+        </div>
+        <p class="text-sm text-silver max-w-md">
+          Zero build tools required—just drop <code class="font-mono text-gold bg-onyx px-1.5 py-0.5 rounded border border-white/10">index.html</code> and <code class="font-mono text-gold bg-onyx px-1.5 py-0.5 rounded border border-white/10">profile.jpg</code> into your repository.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+        <div class="spotlight-card rounded-2xl p-6 sm:p-7 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="w-9 h-9 rounded-xl bg-gold text-noir font-mono font-extrabold text-sm flex items-center justify-center">01</span>
+            <span class="px-2.5 py-1 rounded-full bg-gold/10 border border-gold/25 text-gold font-mono text-[11px] font-semibold">PORTRAIT FILE</span>
+          </div>
+          <h3 class="font-display font-bold text-lg text-ivory">Rename Photo to profile.jpg</h3>
+          <p class="text-sm text-silver leading-relaxed">
+            Choose a sharp portrait photo and name it <code class="font-mono text-ivory bg-noir px-1.5 py-0.5 rounded border border-white/10">profile.jpg</code>. Test how it looks right now using the <strong class="text-ivory">Upload / Test Photo</strong> button in the left hero panel.
+          </p>
+        </div>
+
+        <div class="spotlight-card rounded-2xl p-6 sm:p-7 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="w-9 h-9 rounded-xl bg-gold text-noir font-mono font-extrabold text-sm flex items-center justify-center">02</span>
+            <span class="px-2.5 py-1 rounded-full bg-emeraldAccent/10 border border-emeraldAccent/25 text-emeraldAccent font-mono text-[11px] font-semibold">GITHUB REPO</span>
+          </div>
+          <h3 class="font-display font-bold text-lg text-ivory">Upload Both Files to GitHub</h3>
+          <p class="text-sm text-silver leading-relaxed">
+            Create a public GitHub repository (e.g., <code class="font-mono text-ivory bg-noir px-1.5 py-0.5 rounded border border-white/10">atul-portfolio</code>) and upload both <code class="font-mono text-ivory bg-noir px-1.5 py-0.5 rounded border border-white/10">index.html</code> and <code class="font-mono text-ivory bg-noir px-1.5 py-0.5 rounded border border-white/10">profile.jpg</code> to the root directory.
+          </p>
+        </div>
+
+        <div class="spotlight-card rounded-2xl p-6 sm:p-7 space-y-3">
+          <div class="flex items-center justify-between">
+            <span class="w-9 h-9 rounded-xl bg-emeraldAccent text-noir font-mono font-extrabold text-sm flex items-center justify-center">03</span>
+            <span class="px-2.5 py-1 rounded-full bg-gold/10 border border-gold/25 text-gold font-mono text-[11px] font-semibold">VERCEL LIVE</span>
+          </div>
+          <h3 class="font-display font-bold text-lg text-ivory">Import &amp; Deploy on Vercel</h3>
+          <p class="text-sm text-silver leading-relaxed">
+            Sign in at <strong class="text-ivory">vercel.com</strong> with GitHub, select <strong class="text-ivory">Add New → Project</strong>, import your repository, and click <strong class="text-ivory">Deploy</strong>. Your site goes live automatically in seconds.
+          </p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================== -->
+  <footer class="bg-[#060608] border-t border-white/10 text-silver py-10 px-4 sm:px-6 no-print">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono">
+      <div class="text-center sm:text-left">
+        <p class="text-ivory font-semibold">Atul Kumar Mishra</p>
+        <p class="text-silver mt-0.5">B.Tech CSE (AI &amp; Data Science) • Shri Ram College, Jabalpur (RGPV)</p>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-center gap-4">
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="hover:text-ivory transition">
+          <i class="fa-brands fa-github mr-1 text-gold"></i> GitHub
+        </a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="hover:text-gold transition">
+          <i class="fa-brands fa-linkedin mr-1 text-gold"></i> LinkedIn
+        </a>
+        <button type="button" onclick="copyText('atulkumarmishra.dev@gmail.com', 'Email copied to clipboard!')" class="hover:text-emeraldAccent transition">
+          <i class="fa-solid fa-envelope mr-1 text-emeraldAccent"></i> Copy Email
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       PROJECT CASE STUDY MODAL
+  ========================================================== -->
+  <div
+    id="project-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-md no-print"
+    onclick="closeProjectModal()"
+  >
+    <div
+      class="w-full max-w-xl rounded-2xl bg-onyx border border-gold/30 p-6 sm:p-8 shadow-2xl relative space-y-5 max-h-[88vh] overflow-y-auto"
+      onclick="event.stopPropagation()"
+    >
+      <button
+        type="button"
+        onclick="closeProjectModal()"
+        aria-label="Close modal"
+        class="absolute top-5 right-5 w-9 h-9 rounded-xl bg-noir border border-white/10 hover:border-gold/40 text-silver hover:text-gold flex items-center justify-center transition"
+      >
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div>
+        <span id="modal-category" class="inline-block px-3 py-1 rounded-lg bg-gold/10 border border-gold/25 text-gold font-mono text-xs font-semibold mb-2">
+          CATEGORY
+        </span>
+        <h3 id="modal-title" class="font-display font-extrabold text-2xl text-ivory">
+          Project Title
+        </h3>
+      </div>
+
+      <div class="space-y-3.5 text-sm">
+        <div class="p-4 rounded-xl bg-noir border border-white/10">
+          <p class="font-mono text-[11px] font-bold uppercase tracking-wider text-gold mb-1">Problem</p>
+          <p id="modal-problem" class="text-silver leading-relaxed"></p>
+        </div>
+
+        <div class="p-4 rounded-xl bg-noir border border-white/10">
+          <p class="font-mono text-[11px] font-bold uppercase tracking-wider text-emeraldAccent mb-1">Engineering Approach</p>
+          <p id="modal-approach" class="text-silver leading-relaxed"></p>
+        </div>
+
+        <div class="p-4 rounded-xl bg-noir border border-white/10">
+          <p class="font-mono text-[11px] font-bold uppercase tracking-wider text-ivory mb-1">Key Takeaways</p>
+          <ul id="modal-takeaways" class="space-y-1 text-silver list-disc pl-5"></ul>
+        </div>
+      </div>
+
+      <div>
+        <p class="font-mono text-[11px] font-bold uppercase tracking-wider text-silver mb-2">Tech Stack</p>
+        <div class="flex flex-wrap gap-2" id="modal-tags"></div>
+      </div>
+
+      <div class="pt-4 border-t border-white/10 flex items-center justify-between">
+        <a
+          id="modal-repo-link"
+          href="https://github.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-2 text-xs font-mono font-semibold text-gold hover:underline"
+        >
+          <i class="fa-brands fa-github text-base"></i> View Repository
+        </a>
+        <button
+          type="button"
+          onclick="closeProjectModal()"
+          class="px-4 py-2 rounded-xl bg-gold text-noir font-mono text-xs font-bold hover:bg-goldLight transition"
+        >
+          Close
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       COMMAND PALETTE MODAL (CTRL + K / CMD + K)
+  ========================================================== -->
+  <div
+    id="command-palette"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Quick Command Menu"
+    class="fixed inset-0 z-50 hidden items-start justify-center pt-20 sm:pt-28 p-4 bg-black/80 backdrop-blur-sm no-print"
+    onclick="closeCommandPalette()"
+  >
+    <div
+      class="w-full max-w-lg rounded-2xl bg-onyx border border-gold/35 shadow-2xl overflow-hidden"
+      onclick="event.stopPropagation()"
+    >
+      <div class="flex items-center gap-3 px-4 py-3.5 border-b border-white/10">
+        <i class="fa-solid fa-terminal text-gold text-sm"></i>
+        <input
+          id="command-input"
+          type="text"
+          placeholder="Type a command or jump to section..."
+          oninput="filterCommands(this.value)"
+          class="w-full bg-transparent text-sm text-ivory placeholder-silver focus:outline-none font-mono"
+        />
+        <kbd class="px-2 py-0.5 rounded bg-noir border border-white/10 text-[10px] font-mono text-silver">ESC</kbd>
+      </div>
+      <div id="command-list" class="p-2 max-h-72 overflow-y-auto divide-y divide-white/5">
+        <!-- Populated via JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       JAVASCRIPT: SPOTLIGHT, PHOTO PREVIEW, SKILLS, PROJECTS & CV
+  ========================================================== -->
+  <script>
+    // 1. PROFILE PHOTO HANDLERS (./profile.jpg + LIVE UPLOAD PREVIEW)
+    function handlePhotoLoaded(imgEl) {
+      imgEl.classList.remove('hidden');
+      const fallbackHero = document.getElementById('hero-photo-fallback');
+      if (fallbackHero && imgEl.id === 'hero-profile-photo') {
+        fallbackHero.classList.add('hidden');
+      }
+      document.querySelectorAll('.profile-fallback-badge').forEach(el => el.classList.add('hidden'));
+    }
+
+    function handlePhotoError(imgEl) {
+      imgEl.classList.add('hidden');
+    }
+
+    function previewLocalPhoto(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const previewUrl = URL.createObjectURL(file);
+      document.querySelectorAll('.profile-sync-img').forEach(img => {
+        img.src = previewUrl;
+        img.classList.remove('hidden');
+      });
+      const fallbackHero = document.getElementById('hero-photo-fallback');
+      if (fallbackHero) fallbackHero.classList.add('hidden');
+      document.querySelectorAll('.profile-fallback-badge').forEach(el => el.classList.add('hidden'));
+      showToast('Portrait preview loaded! Save this image as "profile.jpg" in your GitHub repo.');
+    }
+
+    // 2. CURSOR-TRACKING SPOTLIGHT BORDERS
+    document.addEventListener('mousemove', e => {
+      document.querySelectorAll('.spotlight-card').forEach(card => {
+        const rect = card.getBoundingClientRect();
+        card.style.setProperty('--mouse-x', `${e.clientX - rect.left}px`);
+        card.style.setProperty('--mouse-y', `${e.clientY - rect.top}px`);
+      });
+    });
+
+    // 3. TECHNICAL SKILLS DATA
+    const skillsData = [
+      {
+        name: 'C++',
+        badge: 'Proficient',
+        category: 'languages',
+        badgeClass: 'bg-gold/10 border border-gold/25 text-gold',
+        icon: 'fa-solid fa-code',
+        context: 'Strong grasp of STL containers, pointers, OOP principles, and structured algorithmic problem solving.'
+      },
+      {
+        name: 'Python',
+        badge: 'Actively Building',
+        category: 'languages',
+        badgeClass: 'bg-emeraldAccent/10 border border-emeraldAccent/25 text-emeraldAccent',
+        icon: 'fa-brands fa-python',
+        context: 'Building CLI utilities, file-handling scripts, and core foundations for Data Science workflows.'
+      },
+      {
+        name: 'Data Structures & Algorithms',
+        badge: 'RGPV AD-303',
+        category: 'core',
+        badgeClass: 'bg-gold/10 border border-gold/25 text-goldLight',
+        icon: 'fa-solid fa-diagram-project',
+        context: 'Arrays, linked lists, stacks, queues, trees, recursion, and time/space complexity analysis.'
+      },
+      {
+        name: 'C & Java Basics',
+        badge: 'Academic Core',
+        category: 'languages',
+        badgeClass: 'bg-white/5 border border-white/10 text-ivory',
+        icon: 'fa-solid fa-terminal',
+        context: 'Procedural programming fundamentals in C and introductory object-oriented programming in Java.'
+      },
+      {
+        name: 'Probability & Statistics',
+        badge: 'RGPV AD-302',
+        category: 'core',
+        badgeClass: 'bg-emeraldAccent/10 border border-emeraldAccent/25 text-emeraldAccent',
+        icon: 'fa-solid fa-chart-column',
+        context: 'Statistical distributions, descriptive metrics, and mathematical reasoning for AI & Data Science.'
+      },
+      {
+        name: 'Git, GitHub & Vercel',
+        badge: 'Deployment Workflow',
+        category: 'tools',
+        badgeClass: 'bg-gold/10 border border-gold/25 text-gold',
+        icon: 'fa-brands fa-github',
+        context: 'Version-controlled repositories, clean commits, and zero-config live web hosting on Vercel.'
+      }
+    ];
+
+    function renderSkills(filter = 'all') {
+      const grid = document.getElementById('skills-grid');
+      const items = filter === 'all' ? skillsData : skillsData.filter(s => s.category === filter);
+
+      grid.innerHTML = items.map(skill => `
+        <div class="spotlight-card rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <div class="w-10 h-10 rounded-xl bg-noir border border-white/10 flex items-center justify-center text-gold text-base">
+                <i class="${skill.icon}"></i>
+              </div>
+              <span class="px-2.5 py-1 rounded-full font-mono text-[11px] font-semibold ${skill.badgeClass}">
+                ${skill.badge}
+              </span>
+            </div>
+            <h3 class="font-display font-bold text-lg text-ivory">${skill.name}</h3>
+            <p class="text-xs sm:text-sm text-silver leading-relaxed mt-2">
+              ${skill.context}
+            </p>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    document.querySelectorAll('.skill-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.skill-tab').forEach(b => {
+          b.className = 'skill-tab px-4 py-2 rounded-xl text-xs font-mono font-semibold bg-onyx text-silver border border-white/10 hover:border-gold/40 hover:text-ivory transition';
+        });
+        btn.className = 'skill-tab px-4 py-2 rounded-xl text-xs font-mono font-bold bg-gold text-noir shadow-sm transition';
+        renderSkills(btn.dataset.skillFilter);
+      });
+    });
+
+    // 4. AUTHENTIC 2ND-YEAR ENGINEERING PROJECTS
+    const projectsData = [
+      {
+        id: 'dsa-vault',
+        title: 'C++ DSA & Algorithmic Vault',
+        category: 'C++ • RGPV AD-303',
+        summary: 'Structured implementations of arrays, linked lists, trees, sorting, and algorithmic practice problems written during 3rd-semester coursework.',
+        problem: 'Needed a clean, well-documented personal reference of core Data Structures & Algorithms to connect RGPV AD-303 theory with practical C++ coding.',
+        approach: 'Implemented linear and non-linear data structures from scratch in modular C++ files with inline dry-run comments and complexity notes.',
+        takeaways: [
+          'Mastered pointer manipulation in Singly/Doubly Linked Lists and Binary Search Trees.',
+          'Compared time and space tradeoffs across Bubble, Merge, and Quick Sort.',
+          'Created a reusable revision vault for semester exams and coding practice.'
+        ],
+        tags: ['C++', 'STL', 'Data Structures', 'Algorithms'],
+        repo: 'https://github.com/'
+      },
+      {
+        id: 'sgpa-cli',
+        title: 'Academic SGPA & Attendance CLI',
+        category: 'Python • CLI Utility',
+        summary: 'Command-line utility built while learning Python to calculate RGPV semester SGPA and track subject-wise 75% attendance eligibility.',
+        problem: 'Manually calculating credit-weighted RGPV SGPA and checking how many classes are needed to maintain 75% attendance was repetitive.',
+        approach: 'Built an interactive Python CLI script using dictionaries, modular functions, and local file storage to compute SGPA and attendance buffers.',
+        takeaways: [
+          'Strengthened Python fundamentals including loops, input validation, and file I/O.',
+          'Translated official RGPV credit-point formulas into clean, reusable Python functions.',
+          'Delivered a practical daily student tool with zero external dependencies.'
+        ],
+        tags: ['Python', 'CLI Script', 'File I/O', 'Logic Building'],
+        repo: 'https://github.com/'
+      },
+      {
+        id: 'portfolio-cv',
+        title: 'Personal Portfolio & Print-Ready CV',
+        category: 'HTML / Tailwind / JS • Web',
+        summary: 'This responsive 50/50 split-screen web app built with semantic HTML, Tailwind CSS, and vanilla JS, deployed via GitHub + Vercel.',
+        problem: 'Wanted a distinctive, fast-loading personal website showcasing my portrait, core identity, and an instant print-ready CV without heavy frameworks.',
+        approach: 'Engineered a single-file responsive layout pairing a locked 50/50 split hero with dark-luxury editorial sections, live photo preview, and dedicated @media print CSS.',
+        takeaways: [
+          'Crafted Carbon Noir & Champagne Gold editorial hierarchy with cursor spotlight cards.',
+          'Built client-side portrait preview, inline CV editing, and a Ctrl+K command menu.',
+          'Structured single-file architecture for zero-config Vercel deployment.'
+        ],
+        tags: ['HTML5', 'Tailwind CSS', 'Vanilla JS', 'GitHub & Vercel'],
+        repo: 'https://github.com/'
+      }
+    ];
+
+    function renderProjects() {
+      const grid = document.getElementById('projects-grid');
+      grid.innerHTML = projectsData.map((proj, index) => `
+        <article
+          onclick="openProjectModal('${proj.id}')"
+          class="cursor-pointer spotlight-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between group"
+        >
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3.5">
+              <span class="px-2.5 py-1 rounded-full bg-gold/10 border border-gold/25 text-gold font-mono text-[11px] font-semibold">
+                ${proj.category}
+              </span>
+              <span class="font-mono text-xs font-bold text-silver/50">0${index + 1}</span>
+            </div>
+
+            <h3 class="font-display font-bold text-xl text-ivory group-hover:text-gold transition">
+              ${proj.title}
+            </h3>
+
+            <p class="text-xs sm:text-sm text-silver leading-relaxed mt-2.5">
+              ${proj.summary}
+            </p>
+          </div>
+
+          <div class="mt-6 pt-4 border-t border-white/10 space-y-3.5">
+            <div class="flex flex-wrap gap-1.5">
+              ${proj.tags.map(tag => `
+                <span class="px-2.5 py-0.5 rounded-md bg-noir border border-white/10 text-silver font-mono text-[11px]">
+                  ${tag}
+                </span>
+              `).join('')}
+            </div>
+
+            <div class="flex items-center justify-between pt-1">
+              <span class="inline-flex items-center gap-1.5 text-xs font-display font-bold text-gold group-hover:underline">
+                <span>Inspect Case Study</span>
+                <i class="fa-solid fa-arrow-right text-[10px]"></i>
+              </span>
+
+              <a
+                href="${proj.repo}"
+                target="_blank"
+                rel="noopener noreferrer"
+                onclick="event.stopPropagation()"
+                class="inline-flex items-center gap-1.5 text-xs font-mono text-silver hover:text-ivory transition"
+              >
+                <i class="fa-brands fa-github"></i>
+                <span>Repo</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    // 5. PROJECT MODAL CONTROLS
+    function openProjectModal(id) {
+      const proj = projectsData.find(p => p.id === id);
+      if (!proj) return;
+      document.getElementById('modal-category').textContent = proj.category;
+      document.getElementById('modal-title').textContent = proj.title;
+      document.getElementById('modal-problem').textContent = proj.problem;
+      document.getElementById('modal-approach').textContent = proj.approach;
+      document.getElementById('modal-takeaways').innerHTML = proj.takeaways.map(t => `<li>${t}</li>`).join('');
+      document.getElementById('modal-tags').innerHTML = proj.tags.map(t => `
+        <span class="px-2.5 py-1 rounded-lg bg-noir border border-white/10 text-ivory font-mono text-xs">${t}</span>
+      `).join('');
+      document.getElementById('modal-repo-link').href = proj.repo;
+
+      const modal = document.getElementById('project-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeProjectModal() {
+      const modal = document.getElementById('project-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = '';
+    }
+
+    // 6. QUICK-EDIT CV & PRINT CONTROLS
+    function toggleQuickEditCV() {
+      const drawer = document.getElementById('cv-edit-drawer');
+      drawer.classList.toggle('hidden');
+    }
+
+    function syncCVFields() {
+      document.getElementById('cv-email').textContent = document.getElementById('edit-email').value || 'atulkumarmishra.dev@gmail.com';
+      document.getElementById('cv-phone').textContent = document.getElementById('edit-phone').value || '+91 98765 43210';
+      document.getElementById('cv-github').textContent = document.getElementById('edit-github').value || 'github.com/atulkumarmishra';
+      document.getElementById('cv-linkedin').textContent = document.getElementById('edit-linkedin').value || 'linkedin.com/in/atulkumarmishra';
+      document.getElementById('cv-cgpa').textContent = document.getElementById('edit-cgpa').value || '3rd Sem • Active';
+    }
+
+    function triggerPrintCV() {
+      showToast('Preparing clean white A4 PDF resume...');
+      setTimeout(() => window.print(), 250);
+    }
+
+    function copyResumeSummary() {
+      const email = document.getElementById('cv-email').textContent;
+      const phone = document.getElementById('cv-phone').textContent;
+      const github = document.getElementById('cv-github').textContent;
+      const text = `ATUL KUMAR MISHRA
+B.Tech CSE (Artificial Intelligence & Data Science) — 2nd Year / 3rd Sem
+Shri Ram College, Jabalpur (RGPV) | 2025 – 2029
+Hometown: Deo, Aurangabad, Bihar
+Contact: ${email} | ${phone} | ${github}
+
+EDUCATION:
+- B.Tech CSE (AI & Data Science), Shri Ram College, Jabalpur (RGPV)
+- Class XII (Science / PCM), B.S.S.N. Inter College, Deo, Aurangabad, Bihar
+
+TECHNICAL SKILLS:
+- Languages: C++ (Proficient), Python (Learning), C & Java (Basics)
+- Core CS: Data Structures & Algorithms (AD-303), Probability & Statistics (AD-302), OOP
+- Tools & Web: HTML5, Tailwind CSS, JavaScript, Git, GitHub, Vercel`;
+      copyText(text, 'Resume text copied to clipboard!');
+    }
+
+    // 7. COMMAND PALETTE (CTRL + K / CMD + K)
+    const commandItems = [
+      { label: 'Jump to 50/50 Portrait Hero', icon: 'fa-solid fa-house', action: () => { location.hash = '#hero'; closeCommandPalette(); } },
+      { label: 'Jump to About & Academic Journey', icon: 'fa-solid fa-route', action: () => { location.hash = '#about'; closeCommandPalette(); } },
+      { label: 'Jump to Technical Skills', icon: 'fa-solid fa-code', action: () => { location.hash = '#skills'; closeCommandPalette(); } },
+      { label: 'Jump to Engineering Projects', icon: 'fa-solid fa-folder-open', action: () => { location.hash = '#projects'; closeCommandPalette(); } },
+      { label: 'Download / Print A4 PDF Resume', icon: 'fa-solid fa-file-pdf', action: () => { closeCommandPalette(); triggerPrintCV(); } },
+      { label: 'Quick Edit CV Contact Details', icon: 'fa-solid fa-pen-to-square', action: () => { closeCommandPalette(); location.hash = '#resume'; document.getElementById('cv-edit-drawer').classList.remove('hidden'); } },
+      { label: 'Copy Email Address', icon: 'fa-solid fa-envelope', action: () => { closeCommandPalette(); copyText(document.getElementById('cv-email').textContent, 'Email copied to clipboard!'); } },
+      { label: 'View GitHub + Vercel Launch Guide', icon: 'fa-brands fa-github', action: () => { location.hash = '#deploy'; closeCommandPalette(); } }
+    ];
+
+    function renderCommands(list = commandItems) {
+      const container = document.getElementById('command-list');
+      container.innerHTML = list.map((item, idx) => `
+        <button
+          type="button"
+          onclick="runCommand(${idx})"
+          class="w-full flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-left text-xs sm:text-sm text-silver hover:text-ivory hover:bg-white/5 transition"
+        >
+          <i class="${item.icon} text-gold w-4 text-center"></i>
+          <span>${item.label}</span>
+        </button>
+      `).join('');
+      window._filteredCommands = list;
+    }
+
+    function runCommand(idx) {
+      if (window._filteredCommands && window._filteredCommands[idx]) {
+        window._filteredCommands[idx].action();
+      }
+    }
+
+    function filterCommands(q) {
+      const query = q.toLowerCase().trim();
+      const filtered = commandItems.filter(c => c.label.toLowerCase().includes(query));
+      renderCommands(filtered);
+    }
+
+    function openCommandPalette() {
+      renderCommands(commandItems);
+      const modal = document.getElementById('command-palette');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      const input = document.getElementById('command-input');
+      input.value = '';
+      setTimeout(() => input.focus(), 50);
+    }
+
+    function closeCommandPalette() {
+      const modal = document.getElementById('command-palette');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    document.addEventListener('keydown', e => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        openCommandPalette();
+      } else if (e.key === 'Escape') {
+        closeProjectModal();
+        closeCommandPalette();
+      }
+    });
+
+    // 8. CLIPBOARD & TOAST HELPER
+    let toastTimer;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-message').textContent = msg;
+      toast.classList.remove('translate-y-8', 'opacity-0');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add('translate-y-8', 'opacity-0');
+      }, 3200);
+    }
+
+    function copyText(text, successMsg) {
+      const textarea = document.createElement('textarea');
+      textarea.value = text;
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand('copy');
+        showToast(successMsg);
+      } catch (err) {
+        showToast('Unable to copy text.');
+      }
+      document.body.removeChild(textarea);
+    }
+
+    // 9. SCROLL PROGRESS & STICKY NAVBAR
+    window.addEventListener('scroll', () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+      document.getElementById('scroll-progress').style.width = `${pct}%`;
+
+      const navbar = document.getElementById('sticky-navbar');
+      const heroHeight = document.getElementById('hero').offsetHeight;
+      if (scrollTop > heroHeight * 0.72) {
+        navbar.classList.remove('-translate-y-full', 'opacity-0', 'pointer-events-none');
+      } else {
+        navbar.classList.add('-translate-y-full', 'opacity-0', 'pointer-events-none');
+      }
+    });
+
+    // 10. INITIALIZE ON LOAD
+    window.addEventListener('DOMContentLoaded', () => {
+      renderSkills('all');
+      renderProjects();
+
+      if ('IntersectionObserver' in window) {
+        document.body.classList.add('js-ready');
+        const sections = document.querySelectorAll('.reveal-section');
+        sections.forEach(el => el.classList.add('is-hidden'));
+
+        const observer = new IntersectionObserver(entries => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.remove('is-hidden');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08 });
+
+        sections.forEach(el => observer.observe(el));
+      }
+    });
+  </script>
+</body>
+</html>
